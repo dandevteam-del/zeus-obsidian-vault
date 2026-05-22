@@ -1,0 +1,8 @@
+.next
+node_modules
+public/vault-publish
+public/vault-snapshot.json
+.env
+.env.local
+*.log
+*.tsbuildinfo
